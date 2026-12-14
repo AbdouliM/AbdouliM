@@ -1,38 +1,13 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,100:4c1d95&height=200&section=header&text=Mayssa%20Abdouli&fontSize=52&fontColor=f5f3ff&fontAlignY=42&desc=AI%20%C2%B7%20MLOps%20%C2%B7%20DevOps%20%C2%B7%20Automation&descSize=18&descAlignY=64&animation=fadeIn" alt="Mayssa Abdouli" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:0891b2&height=200&section=header&text=Mayssa%20Abdouli&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=twinkling" alt="Mayssa Abdouli" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=C4B5FD&center=true&vCenter=true&width=620&lines=Du+mod%C3%A8le+%C3%A0+la+production%2C+sans+%C3%A9tapes+manuelles;Conteneurs+%C2%B7+pipelines+%C2%B7+agents+IA;Si+je+le+fais+deux+fois%2C+je+l%27automatise" alt="texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=640&lines=Computer+Engineering+Student+%C2%B7+ENICarthage+%C2%B7+Tunisia;Interested+in+AI%2C+MLOps%2C+DevOps%2C+and+automation." alt="Computer Engineering Student · ENICarthage · Tunisia — Interested in AI, MLOps, DevOps, and automation." />
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/VOTRE_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mayssa.abdouli@enicar.ucar.tn"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
----
-
-### 🌸 Bonjour !
-
-Je suis élève ingénieure en génie informatique à **ENICarthage** (Tunis 🇹🇳).
-Ce qui m'intéresse, c'est tout ce qui se passe **après** l'écriture du code : comment un modèle d'IA arrive en production, comment une application se déploie toute seule, et comment on supprime les tâches répétitives.
-
-
-### 🔄 Le cycle qui me motive
-
-```mermaid
-flowchart LR
-    D[📊 Données] --> M[🧠 Modèle]
-    M --> C[🐳 Conteneur]
-    C --> P[⚙️ CI/CD]
-    P --> S[🚀 Déploiement]
-    S --> O[📈 Suivi]
-    O -. amélioration .-> D
-```
-
-### 🧰 Outils
+### Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cs,cpp,ts,js&perline=6" alt="langages" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,java,cs,cpp,ts,js&perline=6" alt="languages" /><br/>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws,linux,git&perline=6" alt="devops" /><br/>
   <img src="https://skillicons.dev/icons?i=fastapi,flask,spring,dotnet,nodejs,mysql&perline=6" alt="backend" />
 </p>
@@ -48,15 +23,14 @@ flowchart LR
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" />
 </p>
 
-
-### 🟣 Activité
+### Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdouliM/AbdouliM/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdouliM/AbdouliM/output/github-snake.svg" />
-    <img alt="activité" src="https://raw.githubusercontent.com/AbdouliM/AbdouliM/output/github-snake.svg" />
+    <img alt="activity" src="https://raw.githubusercontent.com/AbdouliM/AbdouliM/output/github-snake.svg" />
   </picture>
 </p>
 
-<p align="center"><sub>Merci de votre visite ✨</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:7c3aed,100:4c1d95&height=100&section=footer" alt="" />
