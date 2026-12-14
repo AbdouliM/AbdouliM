@@ -70,12 +70,6 @@ flowchart LR
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" />
 </p>
 
-### 💼 Expérience
-
-| Année | Où | Quoi |
-|:--:|:--|:--|
-| **2026** | CED Tunisia | Stage en intelligence artificielle — agents IA, LLM locaux, Docker, CI/CD |
-| **2025** | CED Tunisia | Stage full-stack — Angular, ASP.NET Core, MySQL, API REST |
 
 ### 🟣 Activité
 
