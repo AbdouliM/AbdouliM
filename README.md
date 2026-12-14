@@ -16,28 +16,6 @@
 Je suis élève ingénieure en génie informatique à **ENICarthage** (Tunis 🇹🇳).
 Ce qui m'intéresse, c'est tout ce qui se passe **après** l'écriture du code : comment un modèle d'IA arrive en production, comment une application se déploie toute seule, et comment on supprime les tâches répétitives.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔭 En ce moment j'explore**
-- 🤖 les LLM, le RAG et les agents IA
-- 📦 le cycle de vie des modèles (MLOps)
-- ⚙️ les pipelines CI/CD et l'infra en conteneurs
-- 🔁 l'automatisation de tests et de systèmes
-
-</td>
-<td width="50%" valign="top">
-
-**🧭 Ma façon de travailler**
-- reproductible avant tout
-- tester avant de livrer
-- garder les choses simples
-- documenter pour les autres
-
-</td>
-</tr>
-</table>
 
 ### 🔄 Le cycle qui me motive
 
